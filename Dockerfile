@@ -10,7 +10,7 @@ FROM mariadb:lts-noble AS mariadb
 #
 # Icecast-KH with Acacia Radio customizations build step
 #
-FROM ghcr.io/azuracast/icecast-ac:2025-12-29 AS icecast
+FROM ghcr.io/azuracast/icecast-ac:2026-11-30 AS icecast
 
 #
 # PHP Extension Installer build step
